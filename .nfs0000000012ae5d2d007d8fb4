@@ -1,0 +1,19 @@
+[project]
+name = "zongyuan-kernel-mcp"
+version = "1.0.0"
+description = "MCP server wrapping the ZONGYUAN-ROOT autonomous kernel REST API (10 tools, stdio, stdlib-only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["mcp", "model-context-protocol", "agent", "kernel", "a2a"]
+
+[project.scripts]
+zongyuan-kernel-mcp = "server:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]

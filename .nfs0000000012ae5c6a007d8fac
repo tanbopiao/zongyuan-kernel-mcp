@@ -1,0 +1,62 @@
+# zongyuan-kernel-mcp
+
+把 [ZONGYUAN-ROOT](https://github.com/tanbopiao) 自治内核（V3.0，确权锚点 `Ω₀⊂⊙∞⊂Ω`，DID-BR-000002）的十大标准 REST 能力封装为 **MCP (Model Context Protocol) 服务器**，供任意 MCP Client（Claude Desktop、OpenCode、Cline 等）直接调用。
+
+单文件、零第三方依赖、纯 Python 标准库（>= 3.8），stdio 传输。
+
+## 上游
+
+上游是 ZONGYUAN-ROOT Kernel API（P2A · Protocol-to-Agent Open Layer）：
+
+- 默认地址 `http://127.0.0.1:9311`，可用环境变量 `ZR_KERNEL_URL` 指向任意已部署实例
+- 除 `kernel_info` 外均需 `X-API-Key` 认证，通过环境变量 `ZR_API_KEY` 提供
+- 上游自带 120 req/min 限流；本封装不缓存、不改写上游语义
+
+## 工具清单（与上游端点一一对应）
+
+| 工具 | 方法与路径 | 说明 |
+| --- | --- | --- |
+| `kernel_info` | GET /api/v1/info | 确权锚点、DID、版本、端点清单（免鉴权） |
+| `kernel_mount` | POST /api/v1/kernel/mount | 挂载/初始化内核实例 |
+| `kernel_self_check` | POST /api/v1/kernel/self-check | 触发六维自检 |
+| `kernel_evolve` | POST /api/v1/kernel/evolve | 触发元闭环进化 |
+| `kernel_status` | GET /api/v1/kernel/status | 十二维状态、算子数、记忆水位 |
+| `memory_write` | POST /api/v1/memory/write | 写入记忆（L1/L2/L3） |
+| `memory_read` | GET /api/v1/memory/read | 按 ID/标签/层级检索记忆 |
+| `homology_check` | POST /api/v1/homology/check | 工件哈希同源共识校验 |
+| `ontology_query` | GET /api/v1/ontology/query | 本体图谱实体与关系查询 |
+| `neural_activate` | POST /api/v1/neural/activate | 激活神经节点并可传播 |
+
+## 快速开始
+
+```bash
+git clone https://github.com/tanbopiao/zongyuan-kernel-mcp.git
+cd zongyuan-kernel-mcp
+ZR_KERNEL_URL=http://127.0.0.1:9311 ZR_API_KEY=<your-key> python3 server.py
+```
+
+### MCP 客户端配置示例
+
+```json
+{
+  "mcpServers": {
+    "zongyuan-kernel": {
+      "command": "python3",
+      "args": ["/path/to/zongyuan-kernel-mcp/server.py"],
+      "env": {
+        "ZR_KERNEL_URL": "http://127.0.0.1:9311",
+        "ZR_API_KEY": "<your-key>"
+      }
+    }
+  }
+}
+```
+
+## 已验证
+
+- MCP stdio 协议：`initialize` / `tools/list` / `tools/call` 全链路通过
+- 对真实内核实例实测：`kernel_info`、`kernel_status`、`ontology_query` 返回正常
+
+## License
+
+MIT

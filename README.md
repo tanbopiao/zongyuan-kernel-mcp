@@ -62,3 +62,10 @@ ZR_KERNEL_URL=http://127.0.0.1:9311 ZR_API_KEY=<your-key> python3 server.py
 ## License
 
 MIT
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->

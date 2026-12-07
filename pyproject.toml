@@ -1,12 +1,25 @@
 [project]
 name = "zongyuan-kernel-mcp"
-version = "1.0.0"
-description = "MCP server wrapping the ZONGYUAN-ROOT autonomous kernel REST API (10 tools, stdio, stdlib-only)"
+version = "1.0.2"
+description = "Give any MCP client 10 standard tools over an autonomous agent kernel: mount, self-check, evolve, status, memory, audit. MCP over stdio, pure stdlib."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
 authors = [{ name = "tanbopiao" }]
 keywords = ["mcp", "model-context-protocol", "agent", "kernel", "a2a"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://www.huodouai.com"
+Repository = "https://github.com/tanbopiao/zongyuan-kernel-mcp"
 
 [project.scripts]
 zongyuan-kernel-mcp = "server:main"

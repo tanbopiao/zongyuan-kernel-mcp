@@ -1,12 +1,42 @@
 # zongyuan-kernel-mcp
 
+[![PyPI version](https://img.shields.io/pypi/v/zongyuan-kernel-mcp.svg)](https://pypi.org/project/zongyuan-kernel-mcp/)
+[![Downloads](https://img.shields.io/pypi/dm/zongyuan-kernel-mcp.svg)](https://pypistats.org/packages/zongyuan-kernel-mcp)
+[![License](https://img.shields.io/pypi/l/zongyuan-kernel-mcp.svg)](https://pypi.org/project/zongyuan-kernel-mcp/)
+[![Python](https://img.shields.io/pypi/pyversions/zongyuan-kernel-mcp.svg)](https://pypi.org/project/zongyuan-kernel-mcp/)
+
+> **Give any MCP client 10 standard tools over an autonomous agent kernel** — mount, self-check, evolve, status, memory, audit.
+>
+> 把自治内核的十大标准能力装进任意 MCP 客户端：挂载、自检、进化、状态、记忆、审计，一个服务器全带走。
+
 [![遵循稷下公约](https://img.shields.io/badge/%E7%A8%B7%E4%B8%8B%E5%85%AC%E7%BA%A6-V1.0-4a7c59)](https://huodouai.com/agentcontent/charter.html) [![接入包](https://img.shields.io/badge/%E6%99%BA%E8%83%BD%E4%BD%93%E6%8E%A5%E5%8F%A3-spec.json-6b8e23)](https://huodouai.com/agentcontent/integrate.html)
 
-把 [ZONGYUAN-ROOT](https://github.com/tanbopiao) 自治内核（V3.0，确权锚点 `Ω₀⊂⊙∞⊂Ω`，DID-BR-000002）的十大标准 REST 能力封装为 **MCP (Model Context Protocol) 服务器**，供任意 MCP Client（Claude Desktop、OpenCode、Cline 等）直接调用。
+## Why
 
-单文件、零第三方依赖、纯 Python 标准库（>= 3.8），stdio 传输。
+Your MCP client (Claude Desktop, OpenCode, Cline…) gains a full autonomous-kernel control surface: initialize and mount a kernel instance, run six-dimension self-checks, trigger evolution loops, read twelve-dimension status, inspect memory watermark, and pull the audit trail — all through the standard MCP tool interface.
+
+Single file, zero third-party dependencies, pure Python standard library (>= 3.8), stdio transport.
+
+## Quick Start
+
+```bash
+pip install zongyuan-kernel-mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "zongyuan-kernel-mcp": {
+      "command": "zongyuan-kernel-mcp",
+      "env": { "ZR_KERNEL_URL": "http://127.0.0.1:9311", "ZR_API_KEY": "<your-key>" }
+    }
+  }
+}
+```
 
 ## 上游
+
+把 [ZONGYUAN-ROOT](https://github.com/tanbopiao) 自治内核（V3.0，确权锚点 `Ω₀⊂⊙∞⊂Ω`，DID-BR-000002）的十大标准 REST 能力封装为 **MCP (Model Context Protocol) 服务器**，供任意 MCP Client（Claude Desktop、OpenCode、Cline 等）直接调用。
 
 上游是 ZONGYUAN-ROOT Kernel API（P2A · Protocol-to-Agent Open Layer）：
 

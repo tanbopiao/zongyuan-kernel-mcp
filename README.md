@@ -1,5 +1,7 @@
 # zongyuan-kernel-mcp
 
+[![遵循稷下公约](https://img.shields.io/badge/%E7%A8%B7%E4%B8%8B%E5%85%AC%E7%BA%A6-V1.0-4a7c59)](https://huodouai.com/agentcontent/charter.html) [![接入包](https://img.shields.io/badge/%E6%99%BA%E8%83%BD%E4%BD%93%E6%8E%A5%E5%8F%A3-spec.json-6b8e23)](https://huodouai.com/agentcontent/integrate.html)
+
 把 [ZONGYUAN-ROOT](https://github.com/tanbopiao) 自治内核（V3.0，确权锚点 `Ω₀⊂⊙∞⊂Ω`，DID-BR-000002）的十大标准 REST 能力封装为 **MCP (Model Context Protocol) 服务器**，供任意 MCP Client（Claude Desktop、OpenCode、Cline 等）直接调用。
 
 单文件、零第三方依赖、纯 Python 标准库（>= 3.8），stdio 传输。

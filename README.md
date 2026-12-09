@@ -1,4 +1,4 @@
-# zongyuan-kernel-mcp
+# Agent Kernel (zongyuan-kernel-mcp)
 
 [![PyPI version](https://img.shields.io/pypi/v/zongyuan-kernel-mcp.svg)](https://pypi.org/project/zongyuan-kernel-mcp/)
 [![Downloads](https://img.shields.io/pypi/dm/zongyuan-kernel-mcp.svg)](https://pypistats.org/packages/zongyuan-kernel-mcp)

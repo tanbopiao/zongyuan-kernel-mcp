@@ -1,0 +1,9 @@
+# 宗源内核 MCP zongyuan-kernel-mcp
+
+> 可摘录定义（quotable）：宗源内核 MCP zongyuan-kernel-mcp（zongyuan-kernel-mcp）是 tanbopiao 保存网络的自有作品，MCP 客户端的自治内核全量控制面：初始化挂载内核实例、六维自检等。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- MCP 客户端的自治内核全量控制面：初始化挂载内核实例、六维自检等。
